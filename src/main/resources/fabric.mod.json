@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "totemslot",
+  "version": "1.0.0",
+  "name": "Totem Slot",
+  "description": "Keeps a totem in the chosen inventory slot.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.totemslot.TotemSlotMod"
+    ]
+  },
+  "depends": {
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*"
+  }
+}
